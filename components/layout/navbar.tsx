@@ -15,6 +15,7 @@ import {
 } from "@/components/ui/sheet";
 import { SheetDescription } from "@/components/ui/sheet";
 import Logo from "@/components/shared/logo";
+import ThemeToggle from "@/components/shared/theme-toggle";
 import { useScroll } from "@/lib/use-scroll";
 
 const NAV = [
@@ -41,7 +42,7 @@ export default function Navbar() {
             <div
                 className={[
                     "mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-8 transition-[height] duration-200",
-                    scrolled ? "h-14" : "h-16",
+                    scrolled ? "h-16" : "h-20",
                 ].join(" ")}
             >
                 {/* Logo */}
@@ -75,6 +76,7 @@ export default function Navbar() {
 
                 {/* Right side */}
                 <div className="flex items-center gap-2">
+                    <ThemeToggle />
                     <Button asChild className="hidden rounded-xl md:inline-flex">
                         <Link href="/contact">Kontakt</Link>
                     </Button>

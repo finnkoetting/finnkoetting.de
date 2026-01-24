@@ -18,12 +18,12 @@ export default function ContactCta() {
                         </div>
 
                         <h2 className="mt-8 text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
-                            Lassen Sie uns sprechen
+                            Jetzt Kontakt aufnehmen
                         </h2>
 
                         <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-                            Sie haben die Idee, ich die Technik. Gemeinsam können wir Ihr nächstes digitales Projekt
-                            zum Erfolg führen. Kontaktieren Sie mich für ein unverbindliches Gespräch.
+                            Haben Sie ein Projekt, eine Idee oder technische Frage?
+                            Ich freue mich darauf, mit Ihnen zu sprechen. Gemeinsam bringen wir Ihr digitales Vorhaben zum Erfolg.
                         </p>
                     </div>
 
@@ -61,7 +61,7 @@ export default function ContactCta() {
                         <Button asChild size="lg" className="w-full rounded-xl text-base sm:w-auto">
                             <Link href="/contact">
                                 <Calendar className="mr-2 h-5 w-5" />
-                                Termin vereinbaren
+                                Vereinbaren Sie jetzt ein unverbindliches Erstgespräch!
                             </Link>
                         </Button>
                     </div>

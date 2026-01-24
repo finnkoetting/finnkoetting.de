@@ -11,32 +11,36 @@ export default function About() {
 
             <div className="mx-auto max-w-screen-2xl px-4 sm:px-6 lg:px-8 py-8">
                 {/* Section Header */}
-                <div className="mx-auto max-w-5xl text-center">
+                <div className="mx-auto max-w-6xl text-center">
                     <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-3xl lg:text-3xl">
-                        Guten Tag 👋, ich bin Finn Kötting
+                        Willkommen – Ich bin Finn Kötting
                     </h2>
                     <p className="mt-2 text-lm leading-relaxed text-muted-foreground">
-                        Als leidenschaftlicher Programmierer helpfe ich ihrem Unternehmen dabei,
-                        digitale Lösungen zu entwickeln, die nicht nur technisch einwandfrei sind,
-                        sondern auch echten Mehrwert bieten.
+                        Als Fachinformatiker für Anwendungs- und Webentwicklung unterstütze ich Unternehmen und Selbstständige
+                        bei der Umsetzung digitaler Projekte. Seit meiner Ausbildung beschäftige ich mich leidenschaftlich mit
+                        modernen Webtechnologien, sauberem Code und funktionalen Lösungen.
                     </p>
                 </div>
 
                 {/* Rowed layout: profile + job text side-by-side */}
-                <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-7xl mx-auto items-center">
+                <div className="mt-10 grid grid-cols-1 sm:grid-cols-4 gap-6 max-w-screen-2xl mx-auto items-center">
                     {/* Profile (left) */}
-                    <div className="flex flex-col sm:flex-row items-center sm:items-center gap-4 sm:gap-6 text-center sm:text-left">
-                        <div className="relative h-32 w-32 overflow-hidden rounded-full ring-1 ring-border">
+                    <div className="flex flex-col sm:flex-row items-center sm:items-center gap-4 sm:gap-6 text-center sm:text-left sm:col-span-3 min-w-0">
+                        <div className="relative h-48 w-48 shrink-0 overflow-hidden rounded-full ring-1 ring-border">
                             <Image src="/portrait.jpeg" alt="Finn Kötting" fill sizes="128px" className="object-cover" />
                         </div>
-                        <div>
+                        <div className="sm:flex-1 min-w-0">
                             <h3 className="text-xl font-semibold">Finn Kötting</h3>
-                            <p className="text-lm text-muted-foreground">Fachinformatiker für Anwendungsentwicklung</p>
+                            <p className="text-lm text-muted-foreground wrap-break-words">
+                                Ich kombiniere technisches Wissen mit kreativem Denken, um Lösungen zu schaffen, die nicht nur funktionieren,
+                                sondern echten Mehrwert bieten. Mein Anspruch: sichere, performante und zukunftsfähige digitale Anwendungen,
+                                perfekt abgestimmt auf Ihre Anforderungen.
+                            </p>
                         </div>
                     </div>
 
                     {/* Job text (right) */}
-                    <div className="mt-4 max-w-6xl text-center sm:text-right sm:mt-0">
+                    <div className="mt-4 text-center sm:text-right sm:mt-0 sm:col-span-1">
                         <Link href="/about" className="text-lm font-medium text-primary underline">Mehr erfahren</Link>
                     </div>
                 </div>

@@ -25,7 +25,7 @@ export default function Footer() {
                     <div className="lg:col-span-2">
                         <Logo />
                         <p className="mt-4 max-w-xs text-sm text-muted-foreground">
-                            Web- & Softwarelösungen für Unternehmen. Schnell online, sicher gehostet, skalierbar.
+                            Web- & Softwareentwicklung in NRW
                         </p>
                         <div className="mt-6 flex items-center gap-2 text-sm text-muted-foreground">
                             <MapPin className="h-4 w-4" />

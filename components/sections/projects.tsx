@@ -14,13 +14,13 @@ export default function Projects() {
                 {/* Section Header */}
                 <div className="mx-auto max-w-3xl text-center">
                     <p className="text-sm font-medium uppercase tracking-widest text-primary">
-                        Erfahrungen
+                        Projekte / Erfahrungen
                     </p>
                     <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
-                        Ausgewählte Projekte
+                        Ausgewählte Referenzen
                     </h2>
                     <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                        Mit verschiedenen Unternehmen konnte ich bereits wertvolle Projekte erfolgreich umsetzen.
+                        Ich durfte bereits mehrere Projekte erfolgreich umsetzen – von Discord-Bots bis hin zu komplexen Anwendungen:
                     </p>
                 </div>
 
@@ -90,7 +90,7 @@ export default function Projects() {
                         </div>
                         <h3 className="text-xl font-semibold">Ihr Unternehmen</h3>
                         <p className="mt-3 text-muted-foreground">
-                            Hier könnte eines Ihrer Projekte stehen. Kontaktieren Sie mich für weitere Informationen!
+                            Ihr Unternehmen könnte hier stehen – sprechen Sie mich an!
                         </p>
                         <Button asChild variant="outline" className="mt-6 rounded-xl">
                             <Link href="/contact">

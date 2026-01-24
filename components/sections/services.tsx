@@ -4,22 +4,22 @@ import { Button } from "@/components/ui/button";
 
 const SERVICES = [
     {
-        title: "Webdesign & Entwicklung",
-        desc: "Moderne Websites und Web-Apps, die schnell laden, sauber aufgebaut sind und Kunden überzeugen – Design und Code aus einer Hand.",
+        title: "Webdesign & Webentwicklung",
+        desc: "Moderne Websites und Web-Apps, die Ihre Marke stärken und Kunden überzeugen.",
         Icon: Code2,
-        features: ["Next.js Frontends", "Responsive & UI/UX", "Skalierbar erweiterbar"],
+        features: ["Responsive Design für alle Endgeräte", "Schnell ladende, sichere Weblösungen", "Maßgeschneiderte Front- und Backend-Entwicklung"],
     },
     {
-        title: "Hosting & Betrieb",
-        desc: "Ich bringe dein Projekt stabil online und halte es sicher am Laufen – Setup, Updates, Backups und Monitoring inklusive.",
+        title: "Hosting & Betrieb / Server & Infrastruktur",
+        desc: "Ich bringe Ihre Lösung stabil online und halte sie sicher am Laufen – mit Updates, Backups und Monitoring.",
         Icon: Server,
-        features: ["Setup & Deployment", "Updates & Backups", "Monitoring & Sicherheit"],
+        features: ["Hosting-Setup & Deployment", "Laufende Wartung & Sicherheitsupdates", "Monitoring & Performance-Checks"],
     },
     {
-        title: "Softwareentwicklung",
-        desc: "Individuelle Lösungen, Erweiterungen und technische Optimierung – pragmatisch umgesetzt, ohne Umwege.",
+        title: "Individuelle Softwareentwicklung & Beratung",
+        desc: "Für spezielle Anforderungen entwickle ich maßgeschneiderte Softwarelösungen und Funktionen.",
         Icon: Brain,
-        features: ["Features & Integrationen", "Debugging & Fixes", "Technische Beratung"],
+        features: ["Individuelle Tools & Integrationen", "Technische Beratung & Optimierung", "Fehlerbehebung & Support"],
     },
 ];
 
@@ -33,7 +33,7 @@ export default function Services() {
                 {/* Section Header */}
                 <div className="mx-auto max-w-3xl text-center">
                     <p className="text-sm font-medium uppercase tracking-widest text-primary">
-                        Dienstleistungen
+                        Dienstleistungen (Services)
                     </p>
                     <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
                         Was ich anbiete

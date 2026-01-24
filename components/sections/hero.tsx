@@ -42,9 +42,13 @@ export default function Hero({ imageSrc }: { imageSrc?: string | StaticImageData
                 <div className="grid gap-10 lg:gap-20 lg:grid-cols-2 lg:items-center">
                     {/* Text Column */}
                     <div className="space-y-5">
-                        <div className="inline-flex items-center gap-2 rounded-full border border-green-400/10 bg-green-400/5 px-4 py-2 text-sm font-medium text-green-400">
+                        {/*<div className="inline-flex items-center gap-2 rounded-full border border-green-400/10 bg-green-400/5 px-4 py-2 text-sm font-medium text-green-400">
                             <span className="h-2 w-2 animate-pulse rounded-full bg-green-400" />
                             Verfügbar für neue Projekte
+                        </div>*/}
+                        <div className="inline-flex items-center gap-2 rounded-full border border-red-400/10 bg-red-400/5 px-4 py-2 text-sm font-medium text-red-400">
+                            <span className="h-2 w-2 animate-pulse rounded-full bg-red-400" />
+                            Aktuell keine Kapazitäten
                         </div>
 
                         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
@@ -53,8 +57,10 @@ export default function Hero({ imageSrc }: { imageSrc?: string | StaticImageData
                         </h1>
 
                         <p className="max-w-lg text-lg leading-relaxed text-muted-foreground">
-                            Schnell online, sicher gehostet, skalierbar. Ich unterstütze Unternehmen
-                            und Startups dabei, digitale Projekte strukturiert und professionell umzusetzen.
+                            Sie suchen eine zuverlässige digitale Lösung für Ihr Unternehmen, Startup oder Projekt?
+                            Ich realisiere professionelle Websites, Web-Apps und individuelle Software – schnell, sicher und skalierbar.
+                            <br /><br />
+                            Digitale Projekte strukturiert umgesetzt – von der Idee bis zur fertigen Anwendung.
                         </p>
 
                         <div className="flex flex-col gap-4 sm:flex-row sm:items-center mt-1">

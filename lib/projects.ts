@@ -15,43 +15,61 @@ export const PROJECTS: Project[] = [
     {
         slug: "ticketer",
         title: "Ticketer",
-        desc: "Programmierung eines Discord-Ticket-Systems mit benutzerfreundlicher Oberfläche und effizienten Verwaltungsfunktionen.",
-        tags: ["Discord Bot", "Support System", "TypeScript"],
+        desc: "Entwicklung eines Discord-Ticket-Systems mit klarer, benutzerfreundlicher Oberfläche und effizienten Verwaltungsfunktionen. Der Fokus lag auf schnellen Abläufen für Support-Teams und einer stabilen, wartbaren technischen Basis.",
+        tags: ["Discord Bot", "Support", "TypeScript"],
         year: `2023–${thisYear}`,
         stack: ["Next.js", "Tailwind", "Figma", "Node.js", "TypeScript", "MongoDB"],
-        highlights: ["Benutzerfreundliche Oberfläche", "Performance-optimiert", "Simple Verwaltung"],
+        highlights: [
+            "Intuitive Oberfläche für Nutzer & Team",
+            "Stabiler Betrieb auch bei hoher Last",
+            "Übersichtliche Verwaltung und Workflows"
+        ],
         link: "https://ticketer.bot/",
     },
     {
         slug: "wouldyou",
-        title: "Would You",
-        desc: "Entwicklung des interaktiven \"Higher-Lower\"-Spiels für den Discord-Bot WouldYouBot – mit Fokus auf Performance und Nutzererlebnis.",
+        title: "Would You – Interaktives Spiel",
+        desc: "Umsetzung eines „Higher-Lower“-Spiels für den Discord-Bot „WouldYouBot“ – mit besonderem Fokus auf Performance, saubere Spiel-Logik und ein flüssiges Nutzererlebnis im laufenden Betrieb.",
         tags: ["Discord Bot", "Gaming", "TypeScript"],
         year: `2022–${thisYear}`,
         stack: ["Next.js", "Tailwind", "Figma", "Node.js", "TypeScript", "MongoDB"],
-        highlights: ["Interaktives Spiel", "Performance-optimiert", "Hohe Nutzerzahlen"],
+        highlights: [
+            "Interaktiver Spielmodus mit guter Nutzerführung",
+            "Performance-optimiert für schnelle Reaktionen",
+            "Bewährt bei hoher Nutzung im Live-Betrieb"
+        ],
         link: "https://wouldyoubot.gg/",
     },
     {
         slug: "tribe-island",
         title: "Tribe Island",
-        desc: "Gestaltung und technische Umsetzung der Website für das Indie-Spiel Tribe Island – Fokus auf Performance und ansprechendes Design.",
-        tags: ["Webentwicklung", "Indie Game", "Performance"],
+        desc: "Gestaltung und technische Umsetzung einer Website für das Indie-Spiel „Tribe Island“. Ziel war eine überzeugende Präsentation des Spiels – mit modernem Design, klarer Struktur und schnellen Ladezeiten.",
+        tags: ["Webentwicklung", "Landingpage", "Performance"],
         year: `2026`,
         stack: ["Next.js"],
-        highlights: ["Ansprechendes Design", "Performance-optimiert", "Spielpräsentation"],
+        highlights: [
+            "Modernes Design mit klarem Aufbau",
+            "Sehr schnelle Ladezeiten und saubere Umsetzung",
+            "Optimiert für Spielpräsentation & Conversion"
+        ],
         link: "",
     },
     {
         slug: "casa-raschke",
-        title: "Casa Raschke",
-        desc: "Entwurf und Planung einer Vereinswebsite mit modernem Design – inklusive Konzept für ein Forum.",
-        tags: ["Webdesign", "Verein", "Forum"],
+        title: "Casa Raschke – Vereinshomepage",
+        desc: "Konzeption und Design einer modernen Vereinswebsite mit klarer Informationsstruktur. Zusätzlich wurde ein Forum als Erweiterung konzeptionell vorbereitet, um Community-Interaktion zu ermöglichen.",
+        tags: ["Webdesign", "Verein", "Konzept"],
         year: `2025`,
         stack: ["Figma"],
-        highlights: ["Modernes Design", "Forum-Konzept", "Community-Fokus"],
+        highlights: [
+            "Modernes, nutzerfreundliches Design",
+            "Forum-Konzept als Erweiterung vorbereitet",
+            "Community-Fokus mit klarer Struktur"
+        ],
+        link: "",
     }
 ];
+
 
 export const getProject = (slug: string) => {
     const s = decodeURIComponent(slug).trim().toLowerCase();

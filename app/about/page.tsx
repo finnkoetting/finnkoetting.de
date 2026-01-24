@@ -1,9 +1,19 @@
 import Image from "next/image";
 
 const SKILLS: string[] = [
-    'TypeScript', 'JavaScript', 'React', 'Next.js', 'Node.js', 'Tailwind CSS',
-    'HTML & CSS', 'Git', 'MySQL', 'MongoDB', 'Linux', 'REST APIs',
-]
+    "TypeScript",
+    "JavaScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Tailwind CSS",
+    "HTML & CSS",
+    "Git",
+    "MySQL",
+    "MongoDB",
+    "Linux",
+    "REST APIs",
+];
 
 export default function AboutPage() {
     return (
@@ -15,13 +25,24 @@ export default function AboutPage() {
             </div>
 
             {/* Header */}
-            <section className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-20">
+            <section className="mx-auto w-full max-w-screen-6xl px-4 sm:px-6 lg:px-10 py-16 sm:py-24 lg:py-20">
                 <div className="mx-auto max-w-3xl text-center">
                     <h1 className="mt-6 text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
                         Über mich
                     </h1>
+
                     <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                        Entwickler mit Fokus auf sauberen Code, durchdachte Strukturen und Lösungen, die wirklich funktionieren.
+                        <span className="font-semibold">Technik mit Struktur und Verantwortung</span>
+                        <br />
+                        <br />
+                        Ich bin Finn Kötting, angehender Fachinformatiker mit Schwerpunkt Web- und
+                        Softwareentwicklung. Ich unterstütze Unternehmen, Selbstständige und Teams dabei,
+                        digitale Lösungen <span className="font-medium">sauber, zuverlässig und langfristig nutzbar</span>{" "}
+                        umzusetzen.
+                        <br />
+                        <br />
+                        Mein Anspruch ist es, nicht einfach „irgendetwas zu bauen“, sondern Systeme zu entwickeln,
+                        die technisch überzeugen, verständlich bleiben und im Alltag funktionieren.
                     </p>
                 </div>
             </section>
@@ -46,23 +67,28 @@ export default function AboutPage() {
 
                         {/* Bio */}
                         <div>
-                            <h2 className="text-2xl font-semibold">Guten Tag 👋, ich bin Finn Kötting</h2>
-                            <p className="mt-2 text-muted-foreground">Fachinformatiker für Anwendungsentwicklung</p>
+                            <h2 className="text-2xl font-semibold">Meine Arbeitsweise</h2>
+                            <p className="mt-2 text-muted-foreground">Pragmatisch, transparent und lösungsorientiert</p>
 
-                            <p className="mt-6 text-muted-foreground leading-relaxed">
-                                Als leidenschaftlicher Programmierer helfe ich Unternehmen dabei, digitale Lösungen
-                                zu entwickeln, die nicht nur technisch einwandfrei sind, sondern auch echten Mehrwert bieten.
-                            </p>
                             <p className="mt-4 text-muted-foreground leading-relaxed">
-                                Seit mehreren Jahren entwickle ich Websites, Discord Bots und Automatisierungen
-                                für verschiedenste Projekte. Was mich antreibt? Komplexe Probleme in elegante
-                                Lösungen zu verwandeln.
+                                In meinen Projekten lege ich großen Wert auf klare Kommunikation und eine strukturierte
+                                Umsetzung. Technische Entscheidungen werden nachvollziehbar getroffen – immer mit Blick
+                                auf Wartbarkeit, Performance und Zukunftssicherheit.
                             </p>
+
+                            <div className="mt-4">
+                                <p className="text-muted-foreground leading-relaxed">Das können Sie erwarten:</p>
+                                <ul className="mt-3 list-disc pl-8 text-muted-foreground leading-relaxed space-y-2">
+                                    <li>Klare Einschätzung von Aufwand, Prioritäten und Möglichkeiten</li>
+                                    <li>Sauberer, gut strukturierter und wartbarer Code</li>
+                                    <li>Fokus auf Performance, Sicherheit und Skalierbarkeit</li>
+                                    <li>Zuverlässige Zusammenarbeit – auch nach Projektabschluss</li>
+                                </ul>
+                            </div>
+
                             <p className="mt-4 text-muted-foreground leading-relaxed">
-                                Ich lege großen Wert auf Zusammenarbeit, kontinuierliches Lernen und pragmatische
-                                Lösungen. Neben der technischen Umsetzung interessiert mich besonders die
-                                Nutzerseite von Produkten — gutes UX macht den technischen Aufwand erst
-                                wirklich wertvoll.
+                                Zusätzlich lege ich Wert auf eine saubere Nutzerführung und gute UX – denn erst wenn ein
+                                Produkt verständlich und angenehm nutzbar ist, entfaltet die Technik ihren echten Wert.
                             </p>
                         </div>
                     </div>
@@ -81,19 +107,21 @@ export default function AboutPage() {
                         <div className="rounded-3xl card bg-card p-6">
                             <h3 className="font-medium">Fokus</h3>
                             <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
-                                Weniger ist mehr. Klare, fokussierte Lösungen statt Feature-Bloat.
+                                Klare Ziele, klare Umsetzung: lieber eine solide Lösung, die wirkt, statt unnötiger Feature-Komplexität.
                             </p>
                         </div>
+
                         <div className="rounded-3xl card bg-card p-6">
                             <h3 className="font-medium">Performance</h3>
                             <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
-                                Schnelle, optimierte Ergebnisse die Nutzer begeistern.
+                                Schnelle Ladezeiten und saubere Optimierung – für ein Nutzererlebnis, das überzeugt.
                             </p>
                         </div>
+
                         <div className="rounded-3xl card bg-card p-6">
                             <h3 className="font-medium">Wartbarkeit</h3>
                             <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
-                                Code der auch morgen noch verständlich und erweiterbar ist.
+                                Code, der auch morgen noch verständlich ist – und sich sauber erweitern lässt.
                             </p>
                         </div>
                     </div>
@@ -107,7 +135,10 @@ export default function AboutPage() {
 
                     <div className="flex flex-wrap gap-3">
                         {SKILLS.map((s) => (
-                            <span key={s} className="inline-block rounded-full bg-muted px-4 py-2 text-sm text-foreground/90">
+                            <span
+                                key={s}
+                                className="inline-block rounded-full bg-muted px-4 py-2 text-sm text-foreground/90"
+                            >
                                 {s}
                             </span>
                         ))}

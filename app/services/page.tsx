@@ -1,66 +1,68 @@
 
 import Link from "next/link";
-import { Code2, Gauge, Wrench, ArrowRight, CheckCircle2, Server, Bot, Shield, Calendar, FileText } from "lucide-react";
+import { Code2, Gauge, Wrench, ArrowRight, CheckCircle2, Server, Bot, Shield } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import Process from "@/components/sections/process";
 
 const SERVICES = [
     {
-        title: "Webentwicklung",
-        desc: "Moderne Websites und Web-Apps mit Next.js – sauber strukturiert, performant und langfristig wartbar.",
+        title: "Webdesign & Webentwicklung",
+        desc: "Moderne Websites und Web-Anwendungen, die nicht nur optisch überzeugen, sondern auch technisch sauber umgesetzt sind.",
         points: [
-            "Landingpages & Corporate Sites",
-            "Web-Apps & Dashboards",
-            "E-Commerce & Portale"
+            "Responsives Webdesign für alle Endgeräte",
+            "Entwicklung moderner Websites & Web-Apps",
+            "Sauber strukturierter und wartbarer Code",
+            "Performance-Optimierung und schnelle Ladezeiten"
         ],
         Icon: Code2,
     },
     {
         title: "Performance & SEO",
-        desc: "Technisch optimierte Umsetzung mit Fokus auf Ladezeiten, Core Web Vitals und Suchmaschinen.",
+        desc: "Technisch optimierte Umsetzung mit Fokus auf Ladezeiten, Nutzererlebnis und nachhaltige Sichtbarkeit in Suchmaschinen.",
         points: [
-            "Core Web Vitals Optimierung",
-            "Technisches & On-Page SEO",
-            "Barrierefreiheit (a11y)"
+            "Optimierung der Core Web Vitals",
+            "Technisches SEO & On-Page-Optimierung",
+            "Barrierefreiheit (Accessibility / a11y)"
         ],
         Icon: Gauge,
     },
     {
         title: "Automatisierung & APIs",
-        desc: "Individuelle Automatisierungen zur Reduktion manueller Arbeit und Fehlerquellen.",
+        desc: "Individuelle Automatisierungen und API-Anbindungen zur Reduktion manueller Arbeit und zur effizienten Prozessoptimierung.",
         points: [
-            "API-Integrationen",
-            "Webhooks & Workflows",
-            "Individuelle Tools"
+            "API-Integrationen und Schnittstellen",
+            "Webhooks und automatisierte Workflows",
+            "Individuelle Tools und interne Systeme"
         ],
         Icon: Wrench,
     },
     {
         title: "Backend & SaaS",
-        desc: "Skalierbare Backends und SaaS-Lösungen mit sauberer Architektur.",
+        desc: "Skalierbare Backend-Systeme und SaaS-Lösungen mit sauberer Architektur, hoher Sicherheit und langfristiger Wartbarkeit.",
         points: [
-            "REST & Auth-Systeme",
-            "Datenbanken & Modelle",
-            "Dashboards"
+            "REST-APIs und Authentifizierungs-Systeme",
+            "Datenbank-Design & Datenmodelle",
+            "Admin- und Nutzer-Dashboards"
         ],
         Icon: Server,
     },
     {
         title: "Discord & Bots",
-        desc: "Maßgeschneiderte Discord-Bots und Community-Systeme für Support, Automatisierung und Wachstum.",
+        desc: "Maßgeschneiderte Discord-Bots und Community-Systeme für Support, Automatisierung und nachhaltiges Community-Wachstum.",
         points: [
-            "Individuelle Bot-Features",
-            "Konfiguration & Deployment",
-            "Dashboard-Integration"
+            "Individuelle Bot-Funktionen",
+            "Einrichtung, Konfiguration & Deployment",
+            "Dashboard- und API-Anbindung"
         ],
         Icon: Bot,
     },
     {
         title: "Hosting & Wartung",
-        desc: "Zuverlässiger Betrieb deiner Anwendung – sicher, schnell und wartungsarm.",
+        desc: "Zuverlässiger Betrieb Ihrer Anwendung – sicher, performant und wartungsarm, auch nach dem Projektabschluss.",
         points: [
-            "Server & Deployment",
-            "Monitoring & Updates",
-            "Backups & Sicherheit"
+            "Server-Setup & Deployment",
+            "Monitoring, Updates & Wartung",
+            "Backups, Sicherheit & Verfügbarkeit"
         ],
         Icon: Shield,
     },
@@ -69,25 +71,26 @@ const SERVICES = [
 
 export default function ServicesPage() {
     return (
-        <main className="relative w-full overflow-hidden">
+        <main className="relative mx-auto w-full max-w-screen-2xl overflow-hidden">
             {/* Background shapes like Hero */}
             <div
                 aria-hidden
                 className="pointer-events-none absolute inset-0 -z-10 overflow-hidden"
             >
                 <div className="absolute -right-1/4 -top-1/4 h-150 w-150 rounded-full bg-primary/3 blur-3xl" />
-                <div className="absolute -left-1/4 bottom-0 h-125 w-125 rounded-full bg-accent/3 blur-3xl" />
             </div>
 
             <div className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-20">
                 {/* Header */}
                 <div className="mx-auto max-w-3xl text-center">
                     <h1 className="mt-6 text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
-                        Dienstleistungen
+                        Digitale Lösungen, die funktionieren
                     </h1>
                     <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                        Klarer Fokus auf Qualität, Struktur und langfristige Wartbarkeit —
-                        ich liefere Lösungen, die im Alltag zuverlässig funktionieren.
+                        Ich unterstütze Unternehmen, Selbstständige und Startups bei der Umsetzung moderner Web- und Softwareprojekte.
+                        Von der ersten Idee bis zum laufenden Betrieb erhalten Sie klare Beratung, saubere Umsetzung und zuverlässigen Support.
+                        <br /><br />
+                        Mein Fokus liegt auf stabilen, wartbaren und skalierbaren Lösungen, die langfristig Mehrwert schaffen.
                     </p>
                 </div>
 
@@ -121,61 +124,21 @@ export default function ServicesPage() {
 
             <div className="mx-auto max-w-6xl px-4 sm:px-8 h-px bg-linear-to-r from-transparent via-border to-transparent" />
 
-            <section id="process" className="relative">
-                <div className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20 mt-10">
-                    <div className="mx-auto max-w-3xl text-center">
-                        <h2 className="text-3xl font-semibold">So läuft&apos;s ab</h2>
-                        <p className="mt-2 text-muted-foreground">Ein klarer Ablauf: transparent, planbar und zuverlässig — so führe ich Projekte von der Idee zum Livegang.</p>
-                    </div>
-
-                    <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4 max-w-5xl mx-auto">
-                        <div className="flex flex-col items-start gap-4 rounded-2xl card bg-card p-6">
-                            <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                                <Calendar className="h-5 w-5" />
-                            </div>
-                            <h3 className="text-lg font-semibold">Erstgespräch</h3>
-                            <p className="text-sm text-muted-foreground">Kurzes Kennenlernen: Ziele, Umfang und Erwartungen klären.</p>
-                        </div>
-
-                        <div className="flex flex-col items-start gap-4 rounded-2xl card bg-card p-6">
-                            <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                                <FileText className="h-5 w-5" />
-                            </div>
-                            <h3 className="text-lg font-semibold">Konzept & Angebot</h3>
-                            <p className="text-sm text-muted-foreground">Konkretes Konzept, Zeitplan und transparentes Angebot.</p>
-                        </div>
-
-                        <div className="flex flex-col items-start gap-4 rounded-2xl card bg-card p-6">
-                            <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                                <Code2 className="h-5 w-5" />
-                            </div>
-                            <h3 className="text-lg font-semibold">Umsetzung</h3>
-                            <p className="text-sm text-muted-foreground">Entwicklung, Tests und regelmäßige Reviews — transparent und iterativ.</p>
-                        </div>
-
-                        <div className="flex flex-col items-start gap-4 rounded-2xl card bg-card p-6">
-                            <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                                <Shield className="h-5 w-5" />
-                            </div>
-                            <h3 className="text-lg font-semibold">Live & Wartung</h3>
-                            <p className="text-sm text-muted-foreground">Rollout, Monitoring und kontinuierliche Pflege nach Bedarf.</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
+            <Process />
 
             {/* Divider */}
             <div className="mx-auto max-w-6xl px-4 sm:px-8 h-px bg-linear-to-r from-transparent via-border to-transparent mt-20" />
 
             {/* CTA */}
             <div className="mt-16 sm:mt-24 lg:mt-30 mb-16 sm:mb-24 lg:mb-30 px-4 sm:px-6 lg:px-8 flex flex-col items-center gap-6 text-center">
-                <h2 className="text-2xl font-semibold">Projekt besprechen?</h2>
+                <h2 className="text-2xl font-semibold">Jetzt Projekt anfragen</h2>
                 <p className="max-w-lg text-muted-foreground">
-                    Kurze Anfrage reicht. Ich melde mich mit einem Vorschlag für die nächsten Schritte.
+                    Sie planen ein digitales Projekt oder möchten bestehende Systeme verbessern?
+                    Ich unterstütze Sie gerne – ehrlich, direkt und lösungsorientiert.
                 </p>
                 <Button asChild size="lg" className="rounded-xl">
                     <Link href="/contact">
-                        Kontakt aufnehmen
+                        Kontaktieren Sie mich für ein unverbindliches Erstgespräch.
                         <ArrowRight className="ml-2 h-5 w-5" />
                     </Link>
                 </Button>

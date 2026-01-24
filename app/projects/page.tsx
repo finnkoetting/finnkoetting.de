@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, ArrowRight, Calendar, ExternalLink, CheckCircle2 } from "lucide-react";
+import { ArrowUpRight, ArrowRight, Calendar, CheckCircle2 } from "lucide-react";
 import { PROJECTS } from "@/lib/projects";
 import { Button } from "@/components/ui/button";
 
@@ -18,11 +18,12 @@ export default function ProjectsPage() {
             {/* Header */}
             <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 lg:px-8 text-center py-13">
                 <h1 className="mt-6 text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
-                    Meine Projekte
+                    Projekte & Referenzen
                 </h1>
                 <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                    Ausgewählte Arbeiten aus Webentwicklung, Bot-Entwicklung und Automatisierung —
-                    mit Fokus auf Struktur, Performance und Wartbarkeit.
+                    Hier finden Sie eine Auswahl an Projekten, die ich umgesetzt habe – von Webanwendungen über Automatisierungen bis hin zu Community-Systemen.
+                    <br /><br />
+                    Der Fokus liegt dabei immer auf sauberer Umsetzung, guter Nutzerführung, Performance und Wartbarkeit.
                 </p>
             </div>
 
@@ -35,6 +36,9 @@ export default function ProjectsPage() {
                         href={`/projects/${featuredProject.slug}`}
                         className="group relative block rounded-3xl card bg-card p-8 sm:p-10 transition-all duration-300 hover:shadow-xl hover:border-primary/20"
                     >
+                        <span className="absolute top-6 right-6 inline-flex h-8 w-8 items-center justify-center rounded-lg border bg-background text-muted-foreground transition group-hover:border-primary/40 group-hover:text-foreground">
+                            <ArrowUpRight className="h-4 w-4" />
+                        </span>
                         <div className="grid gap-8 lg:grid-cols-2 lg:items-center">
                             <div>
                                 <div className="flex items-center gap-3 mb-4">
@@ -42,12 +46,8 @@ export default function ProjectsPage() {
                                         <Calendar className="h-3 w-3" />
                                         {featuredProject.year}
                                     </span>
-                                    {featuredProject.link && (
-                                        <span className="inline-flex items-center gap-1 text-xs text-muted-foreground">
-                                            <ExternalLink className="h-3 w-3" />
-                                            Live
-                                        </span>
-                                    )}
+
+                                    
                                 </div>
 
                                 <h3 className="text-2xl font-bold sm:text-3xl">{featuredProject.title}</h3>
@@ -153,9 +153,10 @@ export default function ProjectsPage() {
                 <div className="absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-border to-transparent" />
 
                 <div className="mx-auto max-w-3xl pt-20 text-center">
-                    <h2 className="text-2xl font-semibold">Eigenes Projekt starten?</h2>
+                    <h2 className="text-2xl font-semibold">Sie möchten ein ähnliches Projekt umsetzen?</h2>
                     <p className="mt-4 text-muted-foreground">
-                        Lass uns über dein Vorhaben sprechen. Ich melde mich mit einem konkreten Vorschlag.
+                        Wenn Sie eine Idee haben oder eine bestehende Lösung verbessern möchten,
+                        unterstütze ich Sie von der Planung bis zur Umsetzung – transparent, pragmatisch und zuverlässig.
                     </p>
 
                     <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">

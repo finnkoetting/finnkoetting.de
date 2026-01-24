@@ -134,5 +134,9 @@
 @layer components {
   .card {
     @apply border border-border shadow-sm;
+    /* Avoid animating color/variable changes when theme toggles */
+    transition-property: box-shadow, transform;
+    transition-duration: 200ms;
+    will-change: transform, box-shadow;
   }
 }
