@@ -62,7 +62,7 @@ export default function Navbar() {
                                 href={item.href}
                                 aria-current={active ? "page" : undefined}
                                 className={[
-                                    "rounded-xl px-3 py-2 text-sm font-medium transition",
+                                    "rounded-xl px-3 py-2 text-sm font-medium transition w-25 text-center",
                                     active
                                         ? "bg-background text-foreground font-semibold"
                                         : "text-muted-foreground hover:text-foreground hover:font-semibold",

@@ -1,13 +1,38 @@
 "use client";
 
-import React, { useRef, useState } from "react";
+import React, { useRef, useState, useEffect } from "react";
 import Image, { StaticImageData } from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, ChevronDown } from "lucide-react";
 
-export default function Hero({ imageSrc }: { imageSrc?: string | StaticImageData }) {
-    const img = imageSrc ?? "/brand.svg";
+export default function Hero({ imageLight, imageDark }: { imageLight?: string | StaticImageData; imageDark?: string | StaticImageData }) {
+    const lightSrc = imageLight ?? "/hero-image.svg";
+    const darkSrc = imageDark ?? lightSrc;
+
+    const [colorTheme, setColorTheme] = useState<"light" | "dark">(() => {
+        try {
+            const stored = localStorage.getItem("theme");
+            if (stored === "dark" || stored === "light") return stored;
+            return document.documentElement.classList.contains("dark") ? "dark" : "light";
+        } catch {
+            return document.documentElement.classList.contains("dark") ? "dark" : "light";
+        }
+    });
+
+    useEffect(() => {
+        const el = document.documentElement;
+        const obs = new MutationObserver(() => {
+            setColorTheme(el.classList.contains("dark") ? "dark" : "light");
+        });
+        obs.observe(el, { attributes: true, attributeFilter: ["class"] });
+        return () => obs.disconnect();
+    }, []);
+
+    const src = colorTheme === "dark" ? darkSrc : lightSrc;
+    const isStatic = typeof src === "object" && src !== null && "width" in src && "height" in src;
+    const intrinsicWidth = isStatic ? (src as StaticImageData).width : 420;
+    const intrinsicHeight = isStatic ? (src as StaticImageData).height : 420;
     const ref = useRef<HTMLDivElement | null>(null);
     const [transform, setTransform] = useState("perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1)");
 
@@ -79,21 +104,22 @@ export default function Hero({ imageSrc }: { imageSrc?: string | StaticImageData
                             ref={ref}
                             onMouseMove={handleMove}
                             onMouseLeave={handleLeave}
-                            className="relative w-full h-48 sm:h-64 md:h-80 lg:h-[520px] lg:max-w-[720px] mx-auto overflow-visible border-0"
-                            style={{ perspective: 1000 }}
+                            className="mx-auto overflow-visible border-0"
+                            style={{ perspective: 1000, width: "100%", maxWidth: intrinsicWidth }}
                         >
                             <div
-                                className="relative h-full w-full rounded-3xl card bg-card p-4 sm:p-6 lg:p-12"
+                                className="relative w-full rounded-3xl card bg-card p-4 border border-transparent transition-transform will-change-transform"
                                 style={{ transform, transition: "transform 250ms ease-out", transformStyle: "preserve-3d" }}
                             >
-                                <div className="relative h-full w-full rounded-2xl overflow-hidden bg-background flex items-center justify-center">
+                                <div className="relative w-full rounded-2xl overflow-hidden bg-background flex items-center justify-center" style={{ aspectRatio: `${intrinsicWidth} / ${intrinsicHeight}` }}>
                                     <Image
-                                        src={img}
+                                        src={src}
                                         alt="Web- und Softwarelösungen von Finn Kötting"
-                                        fill
+                                        width={intrinsicWidth}
+                                        height={intrinsicHeight}
                                         priority
                                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 420px"
-                                        className="object-contain w-full h-full"
+                                        style={{ width: "100%", height: "100%", objectFit: "contain" }}
                                     />
                                 </div>
                             </div>
