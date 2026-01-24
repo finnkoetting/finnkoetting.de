@@ -10,18 +10,25 @@ export default function Hero({ imageLight, imageDark }: { imageLight?: string | 
     const lightSrc = imageLight ?? "/hero-image.svg";
     const darkSrc = imageDark ?? lightSrc;
 
-    const [colorTheme, setColorTheme] = useState<"light" | "dark">(() => {
-        try {
-            const stored = localStorage.getItem("theme");
-            if (stored === "dark" || stored === "light") return stored;
-            return document.documentElement.classList.contains("dark") ? "dark" : "light";
-        } catch {
-            return document.documentElement.classList.contains("dark") ? "dark" : "light";
-        }
-    });
+    const [colorTheme, setColorTheme] = useState<"light" | "dark">("light");
+    const [mounted, setMounted] = useState(false);
 
     useEffect(() => {
-        const el = document.documentElement;
+        setMounted(true);
+
+        const el = typeof document !== "undefined" ? document.documentElement : null;
+        if (!el) return;
+
+        const resolveTheme = () => {
+            try {
+                const stored = localStorage.getItem("theme");
+                if (stored === "dark" || stored === "light") return stored as "dark" | "light";
+            } catch {}
+            return el.classList.contains("dark") ? "dark" : "light";
+        };
+
+        setColorTheme(resolveTheme());
+
         const obs = new MutationObserver(() => {
             setColorTheme(el.classList.contains("dark") ? "dark" : "light");
         });
